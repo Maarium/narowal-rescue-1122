@@ -32,3 +32,10 @@ Git records the exact changes and commit times. Run `git log --reverse --date=is
 - Built a comparison chart and [decision brief](../reports/findings.md). Medical emergencies and road accidents together represent 82.38% of Narowal's recorded emergencies. Miscellaneous calls show the largest absolute difference from the median district share.
 - Rendered and inspected the SVG. Checked all 13 provincial observations, the two group labels, Narowal's figures and exact regeneration of each report from the local cache.
 - All 15 tests passed. The public repository creation request returned HTTP 403. GitHub account access is connected, but publishing needs a writable project repository.
+
+## 6 · Release rehearsal
+
+- Ran the upgraded analysis with Ctrl+Shift+B in Cloud VS Code. Ran the three task commands from a clean export. The first run downloaded both verified sources. The cached run passed all 15 tests and regenerated the four report files byte for byte.
+- Verified local Markdown links and inspected the chart. The optional map inspector read an empty GeoJSON test file. The laptop and Pakistan map remain uninspected.
+- Reviewed tracked paths and packaged the project independently of the data cache. The release excludes machine reports and input records.
+- At checkout, GitHub had not granted repository creation and the intended public destination was unavailable. Verify actual publication against the remote branch, independently of these local test results.

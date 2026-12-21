@@ -25,4 +25,4 @@ K-means compares seven emergency shares per district. Of four candidate partitio
 
 The [source mirror](https://huggingface.co/datasets/jason1966/ahsanneural_pakistan-traffic-accidents-ntrc-and-pbs) lists an unknown license. Raw tables, maps, machine reports and private records stay out of Git. Run the [response-time analysis](docs/RESPONSE.md) only on authorized local data.
 
-[Two-hour plan](docs/PLAN.md) · [Work log](docs/LOG.md)
+[Ubuntu and VS Code](docs/SETUP.md) · [Two-hour plan](docs/PLAN.md) · [Work log](docs/LOG.md)

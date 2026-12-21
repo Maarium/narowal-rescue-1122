@@ -5,16 +5,48 @@
       "label": "Analyze Rescue 1122 data",
       "type": "process",
       "command": "python3",
-      "args": ["${workspaceFolder}/analyze.py"],
-      "group": {"kind": "build", "isDefault": true},
-      "presentation": {"reveal": "always", "clear": true},
+      "args": [
+        "${workspaceFolder}/analyze.py"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      },
       "problemMatcher": []
     },
     {
       "label": "Check system specifications",
       "type": "process",
       "command": "bash",
-      "args": ["${workspaceFolder}/start.sh", "--specs"],
+      "args": [
+        "${workspaceFolder}/start.sh",
+        "--specs"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Test the Rescue 1122 study",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
       "problemMatcher": []
     }
   ]

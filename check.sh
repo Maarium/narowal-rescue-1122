@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-set -eu
+set -euo pipefail
 map=${1:?Pass the path to your map}
 test -f "$map" || { echo "File missing"; exit 1; }
 grep '^PRETTY_NAME=' /etc/os-release
