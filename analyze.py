@@ -1,5 +1,6 @@
 """Build the Narowal emergency demand study from verified inputs."""
 import csv
+from findings import write_findings
 from mining import study, write_models
 from sources import ROOT, load, write_audit
 
@@ -12,6 +13,7 @@ def main(root=ROOT):
     print(f"{len(districts)} districts checked. {len(issues)} inconsistent annual rows excluded.")
     result = study(districts)
     write_models(reports / "groups.md", districts, result)
+    write_findings(reports, districts, trend, result)
     candidates, k, groups, peers, _ = result
     print(f"{k} groups, silhouette {candidates[k].score:.3f}. Closest profile: {peers[0][1]}.")
     with (root / "district_summary.csv").open("w", newline="", encoding="utf-8") as out:

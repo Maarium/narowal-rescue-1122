@@ -26,3 +26,9 @@ Git records the exact changes and commit times. Run `git log --reverse --date=is
 - Added an offline incident analyzer. It handles offsets and midnight crossings, excludes duplicate keys and invalid intervals, and suppresses timing metrics for small groups.
 - Twelve tests passed, including four artificial incident cases. No real arrival-time estimate, geographic hotspot or deployment gain was calculated.
 - No public remote confirmed at this checkpoint.
+
+## 5 · Findings and verification
+
+- Built a comparison chart and [decision brief](../reports/findings.md). Medical emergencies and road accidents together represent 82.38% of Narowal's recorded emergencies. Miscellaneous calls show the largest absolute difference from the median district share.
+- Rendered and inspected the SVG. Checked all 13 provincial observations, the two group labels, Narowal's figures and exact regeneration of each report from the local cache.
+- All 15 tests passed. The public repository creation request returned HTTP 403. GitHub account access is connected, but publishing needs a writable project repository.

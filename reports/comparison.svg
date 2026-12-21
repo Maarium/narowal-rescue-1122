@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img">
+<title>Narowal emergency shares and the separate Punjab accident series</title>
+<desc>Each call category is compared with its median share across 37 districts. The lower line shows annual Punjab road accident totals.</desc>
+<rect width="1000" height="760" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="42" fill="#112d40" font-size="29" font-weight="bold" text-anchor="start">Narowal’s emergency call mix</text>
+<text x="36" y="73" fill="#465e70" font-size="16" font-weight="normal" text-anchor="start">Cumulative emergency calls by type, compared with the median share across 37 Punjab districts.</text>
+<text x="36" y="119" fill="#465e70" font-size="15" font-weight="bold" text-anchor="start">Emergency type</text>
+<text x="314" y="119" fill="#465e70" font-size="15" font-weight="bold" text-anchor="end">Calls</text>
+<text x="442" y="119" fill="#465e70" font-size="15" font-weight="bold" text-anchor="end">Narowal</text>
+<text x="552" y="119" fill="#465e70" font-size="15" font-weight="bold" text-anchor="end">Median</text>
+<text x="594" y="119" fill="#465e70" font-size="15" font-weight="bold" text-anchor="start">Gap in percentage points</text>
+<line x1="36" y1="132" x2="964" y2="132" stroke="#d6e3ea"/>
+<text x="36" y="160" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Medical</text>
+<text x="314" y="160" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">115,569</text>
+<text x="442" y="160" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">59.80%</text>
+<text x="552" y="160" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">59.80%</text>
+<text x="964" y="160" fill="#465e70" font-size="16" font-weight="bold" text-anchor="end">0.00</text>
+<text x="36" y="200" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Road accidents</text>
+<text x="314" y="200" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">43,633</text>
+<text x="442" y="200" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">22.58%</text>
+<text x="552" y="200" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">24.46%</text>
+<rect x="614.21" y="186" width="112.79" height="15" fill="#325eba"/>
+<text x="964" y="200" fill="#325eba" font-size="16" font-weight="bold" text-anchor="end">-1.88</text>
+<text x="36" y="240" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Miscellaneous</text>
+<text x="314" y="240" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">25,359</text>
+<text x="442" y="240" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">13.12%</text>
+<text x="552" y="240" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">10.64%</text>
+<rect x="727.00" y="226" width="148.73" height="15" fill="#007567"/>
+<text x="964" y="240" fill="#007567" font-size="16" font-weight="bold" text-anchor="end">+2.48</text>
+<text x="36" y="280" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Crime incidents</text>
+<text x="314" y="280" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">4,679</text>
+<text x="442" y="280" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">2.42%</text>
+<text x="552" y="280" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">2.72%</text>
+<rect x="709.18" y="266" width="17.82" height="15" fill="#325eba"/>
+<text x="964" y="280" fill="#325eba" font-size="16" font-weight="bold" text-anchor="end">-0.30</text>
+<text x="36" y="320" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Fire</text>
+<text x="314" y="320" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">3,703</text>
+<text x="442" y="320" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">1.92%</text>
+<text x="552" y="320" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">1.42%</text>
+<rect x="727.00" y="306" width="30.06" height="15" fill="#007567"/>
+<text x="964" y="320" fill="#007567" font-size="16" font-weight="bold" text-anchor="end">+0.50</text>
+<text x="36" y="360" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Drowning</text>
+<text x="314" y="360" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">173</text>
+<text x="442" y="360" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">0.09%</text>
+<text x="552" y="360" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">0.12%</text>
+<rect x="725.21" y="346" width="1.79" height="15" fill="#325eba"/>
+<text x="964" y="360" fill="#325eba" font-size="16" font-weight="bold" text-anchor="end">-0.03</text>
+<text x="36" y="400" fill="#112d40" font-size="16" font-weight="normal" text-anchor="start">Structure collapse</text>
+<text x="314" y="400" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">145</text>
+<text x="442" y="400" fill="#112d40" font-size="16" font-weight="bold" text-anchor="end">0.08%</text>
+<text x="552" y="400" fill="#112d40" font-size="16" font-weight="normal" text-anchor="end">0.07%</text>
+<rect x="727.00" y="386" width="0.55" height="15" fill="#007567"/>
+<text x="964" y="400" fill="#007567" font-size="16" font-weight="bold" text-anchor="end">+0.01</text>
+<line x1="727" y1="137" x2="727" y2="411" stroke="#889ead"/>
+<line x1="36" y1="433" x2="964" y2="433" stroke="#d6e3ea"/>
+<text x="36" y="478" fill="#112d40" font-size="25" font-weight="bold" text-anchor="start">Road accidents across Punjab</text>
+<text x="36" y="506" fill="#465e70" font-size="16" font-weight="normal" text-anchor="start">Separate provincial series by fiscal year. Counts cover all of Punjab.</text>
+<line x1="111" y1="685.0" x2="941" y2="685.0" stroke="#d6e3ea"/>
+<text x="94" y="690.0" fill="#465e70" font-size="14" font-weight="normal" text-anchor="end">3,000</text>
+<line x1="111" y1="635.0" x2="941" y2="635.0" stroke="#d6e3ea"/>
+<text x="94" y="640.0" fill="#465e70" font-size="14" font-weight="normal" text-anchor="end">4,000</text>
+<line x1="111" y1="585.0" x2="941" y2="585.0" stroke="#d6e3ea"/>
+<text x="94" y="590.0" fill="#465e70" font-size="14" font-weight="normal" text-anchor="end">5,000</text>
+<polyline points="112.0,564.0 181.0,585.5 250.0,605.6 319.0,650.2 388.0,682.3 457.0,670.6 526.0,644.0 595.0,580.4 664.0,593.9 733.0,620.3 802.0,608.5 871.0,601.5 940.0,615.1" stroke="#007567" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="112.0" cy="564.0" r="4.5" fill="#007567"/>
+<text x="112.0" y="551.0" fill="#007567" font-size="15" font-weight="bold" text-anchor="middle">5,420</text>
+<text x="112.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2010-11</text>
+<circle cx="181.0" cy="585.5" r="4.5" fill="#007567"/>
+<circle cx="250.0" cy="605.6" r="4.5" fill="#007567"/>
+<text x="250.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2012-13</text>
+<circle cx="319.0" cy="650.2" r="4.5" fill="#007567"/>
+<circle cx="388.0" cy="682.3" r="4.5" fill="#007567"/>
+<text x="388.0" y="669.3" fill="#007567" font-size="15" font-weight="bold" text-anchor="middle">3,054</text>
+<text x="388.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2014-15</text>
+<circle cx="457.0" cy="670.6" r="4.5" fill="#007567"/>
+<circle cx="526.0" cy="644.0" r="4.5" fill="#007567"/>
+<text x="526.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2016-17</text>
+<circle cx="595.0" cy="580.4" r="4.5" fill="#007567"/>
+<circle cx="664.0" cy="593.9" r="4.5" fill="#007567"/>
+<text x="664.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2018-19</text>
+<circle cx="733.0" cy="620.3" r="4.5" fill="#007567"/>
+<circle cx="802.0" cy="608.5" r="4.5" fill="#007567"/>
+<text x="802.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2020-21</text>
+<circle cx="871.0" cy="601.5" r="4.5" fill="#007567"/>
+<circle cx="940.0" cy="615.1" r="4.5" fill="#007567"/>
+<text x="940.0" y="602.1" fill="#007567" font-size="15" font-weight="bold" text-anchor="middle">4,398</text>
+<text x="940.0" y="716" fill="#465e70" font-size="14" font-weight="normal" text-anchor="middle">2022-23</text>
+<text x="36" y="746" fill="#465e70" font-size="13" font-weight="normal" text-anchor="start">Sources   /   Rescue 1122 and Pakistan Bureau of Statistics via the pinned Kaggle mirror</text>
+</g></svg>
