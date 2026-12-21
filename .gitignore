@@ -1,0 +1,27 @@
+# Local inputs and diagnostics
+data/
+private/
+*.csv
+*.csv.gz
+*.xlsx
+*.parquet
+*.pbf
+*.osm*
+*.gpkg
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.tif*
+system-specs.txt
+report.txt
+.env*
+*.pem
+*.key
+*.log
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+.DS_Store

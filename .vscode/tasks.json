@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Analyze Rescue 1122 data",
+      "type": "process",
+      "command": "python3",
+      "args": ["${workspaceFolder}/analyze.py"],
+      "group": {"kind": "build", "isDefault": true},
+      "presentation": {"reveal": "always", "clear": true},
+      "problemMatcher": []
+    },
+    {
+      "label": "Check system specifications",
+      "type": "process",
+      "command": "bash",
+      "args": ["${workspaceFolder}/start.sh", "--specs"],
+      "problemMatcher": []
+    }
+  ]
+}
