@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Start the Narowal project on Ubuntu. No administrator access or uploads.
+# Start the Narowal project on Ubuntu. Downloads public data on first use. No uploads.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
 export LC_ALL=C

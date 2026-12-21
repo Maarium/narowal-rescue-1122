@@ -1,28 +1,25 @@
+"""Build the Narowal emergency demand study from verified inputs."""
 import csv
-from pathlib import Path
+from sources import ROOT, load, write_audit
 
-data = Path(__file__).resolve().parent / "data"
 
-def read(name):
-    with (data / name).open(encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
+def main(root=ROOT):
+    districts, issues, trend = load(root)
+    reports = root / "reports"
+    reports.mkdir(exist_ok=True)
+    write_audit(reports / "audit.md", issues, trend)
+    print(f"{len(districts)} districts checked. {len(issues)} inconsistent annual rows excluded.")
+    with (root / "district_summary.csv").open("w", newline="", encoding="utf-8") as out:
+        writer = csv.writer(out)
+        writer.writerow(["District", "Emergency calls", "Road %", "Medical %"])
+        for row in sorted(districts, key=lambda r: -int(r["Emergency_Calls"])):
+            calls = int(row["Emergency_Calls"])
+            road = int(row["Road_Accidents"]) * 100 / calls
+            medical = int(row["Medical"]) * 100 / calls
+            writer.writerow([row["District"], calls, f"{road:.2f}", f"{medical:.2f}"])
+            if row["District"] == "Narowal":
+                print(f"Narowal: {calls:,} cumulative emergencies, {road:.2f}% road, {medical:.2f}% medical.")
 
-districts = read("pakistan_accidents_district_punjab.csv")
-annual = read("pakistan_road_accidents_2006_2023.csv")
-print(len(districts), "district rows and", len(annual), "accident summary rows")
-print("Annual reporting types:", sorted({r["Year_Type"] for r in annual}))
-assert len({r["District"] for r in districts}) == len(districts)
-rows = []
-for r in districts:
-    calls = int(r["Emergency_Calls"])
-    assert calls > 0
-    rows.append([r["District"], calls, round(100*int(r["Road_Accidents"])/calls, 2),
-                 round(100*int(r["Medical"])/calls, 2)])
-rows.sort(key=lambda row: -row[1])
-with (data.parent / "district_summary.csv").open("w", newline="") as out:
-    writer = csv.writer(out)
-    writer.writerow(["District", "Emergency calls", "Road %", "Medical %"])
-    writer.writerows(rows)
-for district, calls, road, medical in rows:
-    if district == "Narowal":
-        print(f"{district}: {calls:,} cumulative emergency calls, {road}% road, {medical}% medical")
+
+if __name__ == "__main__":
+    main()
