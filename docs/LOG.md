@@ -14,3 +14,9 @@ Git records the exact changes and commit times. Run `git log --reverse --date=is
 - Pinned the mirror revision and both SHA-256 digests. A fresh download in an empty directory reproduced the cached audit byte for byte.
 - Four source tests passed. All 37 district rows reconciled. Flagged three of 79 annual rows and retained 13 consistent Punjab fiscal years. See [audit](../reports/audit.md).
 - Publishing remains queued without a signed-in destination.
+
+## 3 · District mining
+
+- Normalized seven categories to shares, used square roots and compared k from 2 to 5. More starts improved the three-group fit, so increased from 40 to 200 for all candidates. The two-group choice remained unchanged.
+- All eight tests passed. Independently checked all silhouette scores against scikit-learn 1.8.0 within 1e-9. Its 100-start fit agreed on every assignment for k=2. The runtime needs only the Python standard library.
+- Verified the connected account as Maarium. The requested destination is public. GitHub denied repository creation, including HTTP 403 for the public repository. No repository was created by these attempts. Both earlier checkpoints and this one are retained locally.
