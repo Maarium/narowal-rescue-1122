@@ -20,3 +20,9 @@ Git records the exact changes and commit times. Run `git log --reverse --date=is
 - Normalized seven categories to shares, used square roots and compared k from 2 to 5. More starts improved the three-group fit, so increased from 40 to 200 for all candidates. The two-group choice remained unchanged.
 - All eight tests passed. Independently checked all silhouette scores against scikit-learn 1.8.0 within 1e-9. Its 100-start fit agreed on every assignment for k=2. The runtime needs only the Python standard library.
 - Verified the connected account as Maarium. The requested destination is public. GitHub denied repository creation, including HTTP 403 for the public repository. No repository was created by these attempts. Both earlier checkpoints and this one are retained locally.
+
+## 4 · Response measurement
+
+- Added an offline incident analyzer. It handles offsets and midnight crossings, excludes duplicate keys and invalid intervals, and suppresses timing metrics for small groups.
+- Twelve tests passed, including four artificial incident cases. No real arrival-time estimate, geographic hotspot or deployment gain was calculated.
+- No public remote confirmed at this checkpoint.
